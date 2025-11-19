@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/582587066915809570/d35c5da08ad84ee3862b43f55424062a/artifacts
+end_time: 1763569409241
+entry_point_name: ''
+experiment_id: '582587066915809570'
+lifecycle_stage: active
+run_id: d35c5da08ad84ee3862b43f55424062a
+run_name: XGBClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763569396746
+status: 3
+tags: []
+user_id: DELL

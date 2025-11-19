@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/582587066915809570/models/m-464745069e7845feac3e13a585fad1f3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-464745069e7845feac3e13a585fad1f3
+model_size_bytes: 792
+model_uuid: m-464745069e7845feac3e13a585fad1f3
+prompts: null
+run_id: 21907502a3084d5eb4ec2e8198c56ee4
+utc_time_created: '2025-11-19 15:47:31.885751'

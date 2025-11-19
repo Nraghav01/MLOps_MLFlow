@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/582587066915809570/models/m-67285f0d36bc456e82b5e7b347960417/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.3
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.1.1
+mlflow_version: 3.6.0
+model_id: m-67285f0d36bc456e82b5e7b347960417
+model_size_bytes: 104165
+model_uuid: m-67285f0d36bc456e82b5e7b347960417
+prompts: null
+run_id: d35c5da08ad84ee3862b43f55424062a
+utc_time_created: '2025-11-19 16:23:17.640220'

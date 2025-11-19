@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/845429101045276782/models/m-0700e7fe054d4788beb833dc8a07f687/artifacts
+creation_timestamp: 1763564921782
+experiment_id: '845429101045276782'
+last_updated_timestamp: 1763564933587
+model_id: m-0700e7fe054d4788beb833dc8a07f687
+model_type: ''
+name: model
+source_run_id: bb97b709de8140c48787a4296e5ec643
+status: 2
+status_message: null

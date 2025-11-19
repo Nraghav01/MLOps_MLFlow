@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/582587066915809570/96f3d84b33f349329715034b1fa03651/artifacts
+end_time: 1763569396669
+entry_point_name: ''
+experiment_id: '582587066915809570'
+lifecycle_stage: active
+run_id: 96f3d84b33f349329715034b1fa03651
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763569384843
+status: 3
+tags: []
+user_id: DELL

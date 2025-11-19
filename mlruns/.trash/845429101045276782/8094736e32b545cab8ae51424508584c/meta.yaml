@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/845429101045276782/8094736e32b545cab8ae51424508584c/artifacts
+deleted_time: 1763567184913
+end_time: 1763566406484
+entry_point_name: ''
+experiment_id: '845429101045276782'
+lifecycle_stage: deleted
+run_id: 8094736e32b545cab8ae51424508584c
+run_name: XGBClassifier With SMOTE
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763566389316
+status: 3
+tags: []
+user_id: DELL

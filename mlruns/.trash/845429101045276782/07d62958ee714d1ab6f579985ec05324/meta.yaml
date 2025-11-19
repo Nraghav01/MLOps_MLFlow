@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/845429101045276782/07d62958ee714d1ab6f579985ec05324/artifacts
+deleted_time: 1763564963283
+end_time: 1763564784196
+entry_point_name: ''
+experiment_id: '845429101045276782'
+lifecycle_stage: deleted
+run_id: 07d62958ee714d1ab6f579985ec05324
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763564752089
+status: 3
+tags: []
+user_id: DELL

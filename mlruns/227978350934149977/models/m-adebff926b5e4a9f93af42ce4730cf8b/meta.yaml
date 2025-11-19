@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/DELL/Desktop/Python%20DSA/MLOps/MLOps_MLFlow/mlruns/227978350934149977/models/m-adebff926b5e4a9f93af42ce4730cf8b/artifacts
+creation_timestamp: 1763560912926
+experiment_id: '227978350934149977'
+last_updated_timestamp: 1763560939621
+model_id: m-adebff926b5e4a9f93af42ce4730cf8b
+model_type: ''
+name: Logistic Regression
+source_run_id: 8a2af630faa644678619fe00aa7b1136
+status: 2
+status_message: null
